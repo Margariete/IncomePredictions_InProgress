@@ -1,0 +1,52 @@
+domain,subgroup,sex,median_value_2024_dollars,population_count_thousands
+age_group,45 to 54 Years,male,74030.0,19040.0
+marital_status,"Married, Spouse Present",male,71750.0,63880.0
+age_group,35 to 44 Years,male,70630.0,21650.0
+marital_status,Married Total,male,70430.0,68000.0
+age_group,55 to 64 Years,male,64770.0,18810.0
+region,Northeast,male,57010.0,21070.0
+region,West,male,55650.0,29700.0
+age_group,25 to 34 Years,male,55360.0,21730.0
+race_ethnicity,Asian Alone (34),all,54950.0,16860.0
+marital_status,Total,male,54040.0,120800.0
+race_ethnicity,Asian Alone or in Combination,all,53570.0,18450.0
+region,Midwest,male,52690.0,25620.0
+age_group,15 Years and Over,male,52480.0,123000.0
+region,United States,male,52480.0,123000.0
+age_group,45 to 54 Years,female,51770.0,18410.0
+age_group,35 to 44 Years,female,51070.0,20250.0
+region,South,male,50930.0,46640.0
+race_ethnicity,"White Alone, Not Hispanic (31)",all,49830.0,151800.0
+marital_status,Divorced,male,49540.0,10290.0
+marital_status,"Married, Spouse Absent",male,46970.0,4128.0
+age_group,65 to 74 Years,male,46390.0,16080.0
+race_ethnicity,White Alone (31),all,46140.0,189400.0
+race_ethnicity,White Alone or in Combination,all,45940.0,194400.0
+age_group,25 to 34 Years,female,45450.0,20000.0
+race_ethnicity,All Races,all,45140.0,246500.0
+age_group,65 Years and Older,male,43550.0,27460.0
+marital_status,"Married, Spouse Present",female,42580.0,58890.0
+marital_status,Married Total,female,41980.0,63070.0
+age_group,55 to 64 Years,female,41530.0,19210.0
+marital_status,Divorced,female,41060.0,14620.0
+region,Northeast,female,40800.0,21880.0
+age_group,75 Years and Over,male,40130.0,11380.0
+region,Midwest,female,37730.0,25830.0
+region,West,female,37710.0,28400.0
+marital_status,Total,female,37500.0,121300.0
+marital_status,"Single, Never Married",male,37410.0,38700.0
+race_ethnicity,Black Alone (33),all,37050.0,30980.0
+age_group,15 Years and Over,female,36910.0,123400.0
+region,United States,female,36910.0,123400.0
+race_ethnicity,Black Alone or in Combination,all,36850.0,33300.0
+marital_status,Widowed,male,36600.0,3832.0
+race_ethnicity,Hispanic (any race) (4),all,36240.0,42830.0
+region,South,female,34730.0,47320.0
+marital_status,"Married, Spouse Absent",female,34390.0,4187.0
+marital_status,"Single, Never Married",female,32950.0,33050.0
+marital_status,Widowed,female,29150.0,10540.0
+age_group,65 to 74 Years,female,28710.0,17870.0
+age_group,65 Years and Older,female,26780.0,31810.0
+age_group,75 Years and Over,female,25080.0,13940.0
+age_group,15 to 24 Years,male,19940.0,14340.0
+age_group,15 to 24 Years,female,17890.0,13750.0

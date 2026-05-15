@@ -1,0 +1,14 @@
+{
+  "income_rows": 3027,
+  "earnings_rows": 748,
+  "modeling_rows": 1269,
+  "modeling_year_min": 2000,
+  "modeling_year_max": 2024,
+  "domains_used_for_income_model": [
+    "age_group",
+    "marital_status",
+    "race_ethnicity",
+    "region"
+  ],
+  "note": "p20.xlsx is parsed separately as earnings and excluded from the core subgroup income regression target."
+}

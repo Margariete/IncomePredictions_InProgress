@@ -1,0 +1,8 @@
+{
+  "best_model": "gradient_boosting",
+  "train_rows": 228,
+  "test_rows": 72,
+  "best_test_mae": 2833.5964478732562,
+  "best_test_rmse": 3519.1251595365957,
+  "best_test_r2": 0.9575489016847601
+}
